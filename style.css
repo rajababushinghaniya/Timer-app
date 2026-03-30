@@ -1,0 +1,151 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #dfe3ea, #f5f7fa);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Glow Wrapper */
+.wrapper {
+    padding: 20px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff4b5c, #00bcd4, #ffd166);
+    animation: glowRotate 6s linear infinite;
+}
+
+@keyframes glowRotate {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+
+/* Main Circle */
+.circle {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: #e6e9ef;
+    box-shadow: 
+        15px 15px 30px #c1c5cc,
+        -15px -15px 30px #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+/* Time */
+.time {
+    font-size: 36px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Dot */
+.dot {
+    width: 12px;
+    height: 12px;
+    background: #ff4b5c;
+    border-radius: 50%;
+    margin: 15px auto;
+    box-shadow: 0 0 15px #ff4b5c;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    background: #e6e9ef;
+    box-shadow: 
+        5px 5px 10px #c1c5cc,
+        -5px -5px 10px #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:active {
+    box-shadow: inset 5px 5px 10px #c1c5cc,
+                inset -5px -5px 10px #ffffff;
+}
+
+.go { color: #00bcd4; }
+.rst { color: #ff4b5c; }
+
+/* Mode */
+.mode {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+
+/* Clock */
+.clock {
+    margin-top: 10px;
+    padding: 6px 15px;
+    border-radius: 20px;
+    background: #e6e9ef;
+    box-shadow: inset 3px 3px 6px #c1c5cc,
+                inset -3px -3px 6px #ffffff;
+}
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Wrapper for depth */
+.input-box {
+    position: relative;
+}
+
+/* MAIN INPUT */
+.inputs input {
+    width: 60px;
+    padding: 6px 6px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 12px;
+    color: #555;
+    background: #e6e9ef;
+
+    /* 🔥 Realistic 3D effect */
+    box-shadow:
+        6px 6px 12px rgba(0,0,0,0.15),
+        -6px -6px 12px rgba(255,255,255,0.9);
+
+    transition: all 0.3s ease;
+}
+
+/* 🔥 TOP LIGHT LINE (glass effect) */
+.input-box::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 10px;
+    right: 10px;
+    height: 2px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.8);
+}
+
+/* 🔥 FOCUS = PRESS EFFECT */
+.inputs input:focus {
+    box-shadow:
+        inset 4px 4px 8px rgba(0,0,0,0.15),
+        inset -4px -4px 8px rgba(255,255,255,0.9);
+}
+
+/* Placeholder style */
+.inputs input::placeholder {
+    color: #999;
+    font-weight: 500;
+}

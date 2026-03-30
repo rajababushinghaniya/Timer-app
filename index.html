@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Timer UI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="circle">
+
+        <!-- ✅ INPUT BOX ADD KIYA -->
+        <div class="inputs">
+            <input type="number" id="inputMin" placeholder="Min">
+            <input type="number" id="inputSec" placeholder="Sec">
+        </div>
+
+        <div class="time">
+            <span id="min">00</span> :
+            <span id="sec">10</span>
+        </div>
+
+        <div class="dot"></div>
+
+        <div class="buttons">
+            <button class="go" onclick="start()">GO</button>
+            <button class="rst" onclick="reset()">RST</button>
+        </div>
+
+        <p class="mode">TIMER MODE</p>
+
+        <div class="clock" id="clock"></div>
+
+        <!-- ✅ SOUND ADD KIYA -->
+        <audio id="tickSound" src="tik.mpeg"></audio>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
